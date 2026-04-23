@@ -1,1 +1,1 @@
-*.onnx
+# Model artifacts are tracked with Git LFS at the repo root.
