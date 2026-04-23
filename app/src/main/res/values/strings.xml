@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">OnDevice STT</string>
+    <string name="title">On-device STT Test</string>
+    <string name="subtitle">This app uses the best autoresearch quantized Whisper deployment and a deterministic post-correction layer for Indian names, cities, and optional contact names from your phone.</string>
+    <string name="transcript_placeholder">Tap Start Recording, speak, then tap Stop to transcribe locally on device. Grant contacts permission if you want saved contact names added to the correction lexicon.</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="clear_transcript">Clear</string>
+    <string name="status_loading_model">Loading STT model on device...</string>
+    <string name="status_ready">Model ready. Record a short utterance to test STT and post-correction.</string>
+    <string name="status_ready_with_contacts">Model ready. Record a short utterance to test STT and post-correction. %1$d contact names are loaded into the lexicon.</string>
+    <string name="status_model_loading">Model is still loading.</string>
+    <string name="status_recording">Recording... Tap Stop when you are done.</string>
+    <string name="status_transcribing">Transcribing on device...</string>
+    <string name="status_no_speech">No speech detected in the last capture.</string>
+    <string name="status_permission_required">Microphone permission is required to record.</string>
+    <string name="status_mic_error">Unable to initialize the microphone.</string>
+    <string name="status_record_failed">Recording failed: %1$s</string>
+    <string name="status_init_failed">Model initialization failed: %1$s</string>
+    <string name="status_transcribe_failed">Transcription failed: %1$s</string>
+    <string name="label_corrections">Corrections</string>
+    <string name="label_raw">Raw</string>
+</resources>

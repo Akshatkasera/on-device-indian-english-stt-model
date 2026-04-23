@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.OnDeviceSTT" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/slate_700</item>
+        <item name="colorPrimaryVariant">@color/slate_900</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/mint_400</item>
+        <item name="colorSecondaryVariant">@color/mint_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>
